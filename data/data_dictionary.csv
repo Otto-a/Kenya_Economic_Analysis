@@ -1,0 +1,6 @@
+Indicator,Indicator Code,Unit,What it measures
+Foreign Direct Investment,BX.KLT.DINV.WD.GD.ZS,% of GDP,Foreign investment relative to the size of the economy
+GDP Growth,NY.GDP.MKTP.KD.ZG,Annual %,Annual change in Kenya's economic output
+GDP per Capita,NY.GDP.PCAP.CD,Current US$,Economic output per person
+Inflation,FP.CPI.TOTL.ZG,Annual %,Annual change in consumer prices
+Unemployment,SL.UEM.TOTL.ZS,% of labour force,Percentage of the labour force that is unemployed
