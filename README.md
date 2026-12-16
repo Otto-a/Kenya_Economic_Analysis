@@ -30,8 +30,8 @@ Kenya_Economic_Analysis/
 ├── data/
 │   └── kenya_economic_data.csv
 ├── notebooks/
-│   ├── 01_data_understanding.ipynb
-│   └── 02_exploratory_data_analysis.ipynb
+│   ├── data_understanding.ipynb
+│   └── exploratory_data_analysis.ipynb
 ├── sql/
 │   └── kenya_economic_analysis.sql
 └── README.md
