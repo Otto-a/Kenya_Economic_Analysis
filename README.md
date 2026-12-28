@@ -52,3 +52,17 @@ Kenya_Economic_Analysis/
 - Unemployment data begins in 1991.
 - GDP per capita is measured in current US dollars.
 - Correlation does not establish causation.
+
+## Visualizations
+
+### 1. GDP Growth Over Time
+![GDP Growth Over Time](images/gdp_growth.png)
+
+### 2. Inflation Over Time
+![Inflation Over Time](images/inflation_trend.png)
+
+### 3. GDP Per Capita Over Time
+![GDP Per Capita Over Time](images/GDP_per_capita_trend.png)
+
+### 4. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
