@@ -66,3 +66,6 @@ Kenya_Economic_Analysis/
 
 ### 4. Correlation Heatmap
 ![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 5. SQL Analysis
+![SQL Analysis](images/sql_analysis.png)
