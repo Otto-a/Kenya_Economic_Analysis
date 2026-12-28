@@ -17,6 +17,17 @@ It examines five economic indicators:
 - Examine relationships between economic indicators.
 - Practise Python, SQL and data visualisation skills.
 
+## Methodology
+
+The project followed these steps:
+
+1. **Data Collection:** Retrieved Kenya's economic indicators from the World Bank.
+2. **Data Preparation:** Combined the individual datasets into one table using the Year column.
+3. **Data Cleaning:** Checked data types, missing values and duplicate records. Missing values were retained rather than replaced with zero.
+4. **Exploratory Data Analysis:** Used Python, Pandas and Matplotlib to examine trends, distributions and correlations.
+5. **SQL Analysis:** Used MySQL to explore economic trends, calculate averages and compare different periods.
+6. **Visualization:** Created charts to communicate the main findings.
+
 ## Tools Used
 - Python
 - Pandas and NumPy
