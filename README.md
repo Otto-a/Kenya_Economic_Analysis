@@ -9,6 +9,9 @@ It examines five economic indicators:
 - GDP Per Capita
 - Inflation
 - Unemployment
+## Project Report
+
+[View the Full Kenya Economic Analysis Report (PDF)](reports/Kenya_Economic_Analysis_Report.pdf)
 
 ## Objectives
 - Explore long-term economic trends.
