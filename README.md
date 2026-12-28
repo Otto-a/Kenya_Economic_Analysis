@@ -18,9 +18,7 @@ It examines five economic indicators:
 - Practise Python, SQL and data visualisation skills.
 
 ## Methodology
-
 The project followed these steps:
-
 1. **Data Collection:** Retrieved Kenya's economic indicators from the World Bank.
 2. **Data Preparation:** Combined the individual datasets into one table using the Year column.
 3. **Data Cleaning:** Checked data types, missing values and duplicate records. Missing values were retained rather than replaced with zero.
@@ -38,13 +36,25 @@ The project followed these steps:
 ## Project Structure
 ```text
 Kenya_Economic_Analysis/
+│
 ├── data/
+│   ├── Original World Bank csv files
 │   └── kenya_economic_data.csv
+│
+├── images/
+│   ├── gdp_growth.png
+│   ├── inflation_trend.png
+│   ├── Gdp_per_capita_trend.png
+│   ├── correlation_heatmap.png
+│   └── sql_analysis.png
+│
 ├── notebooks/
 │   ├── data_understanding.ipynb
 │   └── exploratory_data_analysis.ipynb
+│
 ├── sql/
 │   └── kenya_economic_analysis.sql
+│
 └── README.md
 ```
 
